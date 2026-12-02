@@ -79,3 +79,5 @@ The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation
 The International Transmission of Commodity Supply Shocks and Inflation: High-Frequency Evidence from Interwar Futures Markets
 Oligopsony and Minimum Wage in Frictional Labor Markets
 The Political Economy of Sovereign Debt Maturity and Default Risk
+What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending
+Monetary policy in a Phelps–Winter Economy
