@@ -85,3 +85,4 @@ Irregular Demand: The Anti-Compromise Effect in the Field
 Competitive Effects of Vertical Integration Under Uncertainty and Incomplete Insurance
 Who Owns Growth?
 Structural Macroeconomics with AI Agents
+Dire Straits? Optimal Monetary-Fiscal Policy When Shocks and Policies Redistribute
