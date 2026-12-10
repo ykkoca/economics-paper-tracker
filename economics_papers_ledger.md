@@ -86,3 +86,4 @@ Competitive Effects of Vertical Integration Under Uncertainty and Incomplete Ins
 Who Owns Growth?
 Structural Macroeconomics with AI Agents
 Dire Straits? Optimal Monetary-Fiscal Policy When Shocks and Policies Redistribute
+Do Firm Effects Add Up?
