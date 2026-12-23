@@ -95,3 +95,6 @@ Generative AI and Unemployment
 AI-Assisted Programming and Labor Demand
 The Many Effects of the Minimum Wage: New Evidence on Employment and Prices
 Demand-Driven Stagnation: Customer Acquisition and Firm Growth
+An Odd Approximation of Inflation for State Dependent Pricing Models
+Artificial Intelligence, Screening, and the Promotion Pipeline
+Trade Deflection: The Spillover Effects of U.S. Tariffs on Import Prices in Bystander Countries
