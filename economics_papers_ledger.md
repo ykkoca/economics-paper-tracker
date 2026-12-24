@@ -98,3 +98,6 @@ Demand-Driven Stagnation: Customer Acquisition and Firm Growth
 An Odd Approximation of Inflation for State Dependent Pricing Models
 Artificial Intelligence, Screening, and the Promotion Pipeline
 Trade Deflection: The Spillover Effects of U.S. Tariffs on Import Prices in Bystander Countries
+Adversarial Hiring
+Will AI Replace Juniors? How Task Complexity Reduces Automation Risk
+Trade Dynamics When Tariffs are not Tariffs
