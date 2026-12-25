@@ -101,3 +101,7 @@ Trade Deflection: The Spillover Effects of U.S. Tariffs on Import Prices in Byst
 Adversarial Hiring
 Will AI Replace Juniors? How Task Complexity Reduces Automation Risk
 Trade Dynamics When Tariffs are not Tariffs
+Where the Young Learn: AI and the Pipeline of Experts
+Global determinacy according to HANK
+The Language of Prices: Firms' Price Setting and Passthrough Behavior in Their Own Words
+Sticky Prices, Slippery Margins: The Time-Varying Anatomy of Price Adjustments
