@@ -105,3 +105,5 @@ Where the Young Learn: AI and the Pipeline of Experts
 Global determinacy according to HANK
 The Language of Prices: Firms' Price Setting and Passthrough Behavior in Their Own Words
 Sticky Prices, Slippery Margins: The Time-Varying Anatomy of Price Adjustments
+Labor Market Power and Wage Rigidity in New Keynesian Business Cycles
+Monetary Policy During Technological Transformation
