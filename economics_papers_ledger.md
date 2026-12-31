@@ -113,3 +113,6 @@ The Main Monetary Policy Shock
 When Stimulus Shows Up: Measurement and the Micro-Macro Consumption Puzzle
 Conduct in U.S. Labor Markets
 Learning by Working: Early-Career Contracts and Lifetime Outcomes
+A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?
+Investment Tournaments
+Rigid on the Way Down, Flexible on the Way Up: Hiring Wages and the Cost of Disinflation
