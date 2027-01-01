@@ -116,3 +116,5 @@ Learning by Working: Early-Career Contracts and Lifetime Outcomes
 A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?
 Investment Tournaments
 Rigid on the Way Down, Flexible on the Way Up: Hiring Wages and the Cost of Disinflation
+The Information Value of Artificial Intelligence: Evidence from Firm Growth and Labor Allocation
+How Fluid Is the U.S. Labor Market? Reconstructing Worker Flows, 1978–2026
